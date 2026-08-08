@@ -24,7 +24,7 @@ A lightweight CLI tool written in Python that allows you to search for movies on
  **Clone the repository:**
 
 
-   cd noodle-downloader
+   cd stremio-downloader
 
 
    pip install -r requirements.txt
