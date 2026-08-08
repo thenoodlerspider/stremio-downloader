@@ -1,0 +1,18 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Local configuration & credentials
+config.json
+*.env
