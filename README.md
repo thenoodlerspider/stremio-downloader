@@ -21,14 +21,14 @@ A lightweight CLI tool written in Python that allows you to search for movies on
 
 ## Installation
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/noodle-downloader.git](https://github.com/your-username/noodle-downloader.git)
+ **Clone the repository:**
+
+
    cd noodle-downloader
-2.
 
-	pip install -r requirements.txt
 
-3.
+   pip install -r requirements.txt
 
-	python3 src/app.py
+
+
+   python3 src/app.py
